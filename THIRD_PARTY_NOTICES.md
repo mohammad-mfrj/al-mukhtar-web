@@ -1,0 +1,8 @@
+# Third party asset notices
+Bundled original IBM Plex Sans Arabic and Inter font files: SIL OFL 1.1. Full copyright/license texts: app/assets/fonts/Plex-OFL.txt and Inter-OFL.txt. Upstream: https://github.com/google/fonts/tree/main/ofl/ibmplexsansarabic and https://github.com/google/fonts/tree/main/ofl/inter. Lucide 0.257.0 font: ISC (Feather portions MIT), full notice app/assets/fonts/Lucide-LICENSE.txt. Selected codepoint mapping uses standard Flutter IconData. No paid font or remote font fetch at runtime. Transitive dependencies and original launcher art still require full release license review.
+
+## Editorial images in iteration 3
+- dining.jpg: Lebanese style hummus, Beyrouthhh at English Wikipedia, CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ ; source https://commons.wikimedia.org/wiki/File:Lebanese_style_hummus.jpg ; resized JPEG and display crop, illustrative only. Visible source credit on home.
+- hero_play.jpg: Padel court Nsambya, Samson Ssemakadde, CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ ; source https://commons.wikimedia.org/wiki/File:Padel_court_Nsambya.jpg ; resized JPEG and display crop, illustrative only.
+- sport_padel.jpg and sport_basketball.jpg were copied from the user's original sports assets, not shown in current home; provenance unverified, remove or clear before public release.
+Country geometry: Natural Earth, 1:10m Admin 0 Countries, public domain. Subset of JO, QA, SA, AE, OM, BH and KW from https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_admin_0_countries.geojson. Approximate boundaries for discovery only.
