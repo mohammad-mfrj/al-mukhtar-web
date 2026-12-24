@@ -14,3 +14,12 @@ Map data: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org
 
 ## Regional OSM place/street index
 Source extracts: https://download.geofabrik.de/asia/jordan.html and https://download.geofabrik.de/asia/gcc-states.html. The separate derived index is licensed ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/; attribution to OpenStreetMap contributors https://www.openstreetmap.org/copyright. Public machine-readable copy: https://al-mukhtar-api.onrender.com/v1/map/dataset . It contains only map features, never Mukhtar user data. The index is a dated snapshot, not a complete business register; exclusions and name requirements apply. See backend/tools/build_osm_index.py to reproduce or refresh it. Maps background tiles remain subject to OSM standard tile policy.
+
+## Additional discovery photography
+- cafe.jpg: Cafe interior - San Francisco, CA, Daderot, CC0 1.0. https://commons.wikimedia.org/wiki/File:Cafe_interior_-_San_Francisco,_CA.jpg
+- indoor.jpg: Inner sports hall, Jupiter115, CC0 1.0. https://commons.wikimedia.org/wiki/File:Inner_sports_hall.jpg
+- market.jpg: Fruit section of a grocery store, Alabama Extension, CC0 1.0. https://commons.wikimedia.org/wiki/File:Fruit_section_of_a_grocery_store.jpg
+- equipment.jpg: Basket balls, WXchaser, CC0 1.0. https://commons.wikimedia.org/wiki/File:Basket_balls.jpg
+- hashem.jpg: Hashem Restaurant Amman 1, Freedom's Falcon, CC BY-SA 3.0, 2014. https://commons.wikimedia.org/wiki/File:Hashem_Restaurant_Amman_1.jpg ; resized derivative licensed CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+- albidda.jpg: Al Bida Park, Westbay Doha, Qatar - panoramio, Jaseem Hamza, CC BY 3.0, 2013. https://commons.wikimedia.org/wiki/File:Al_Bida_Park,_Westbay_Doha,_Qatar_-_panoramio.jpg ; resized JPEG, https://creativecommons.org/licenses/by/3.0/
+CC0 legal text: https://creativecommons.org/publicdomain/zero/1.0/. Category artwork is illustrative, not photography of any specific indexed place; Hashem and Al Bidda photos are archival, not current conditions.
