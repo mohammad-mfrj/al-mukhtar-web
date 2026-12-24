@@ -11,3 +11,6 @@ Country geometry: Natural Earth, 1:10m Admin 0 Countries, public domain. Subset 
 
 ## Maps and public place data
 Map data: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright). Standard tiles: https://operations.osmfoundation.org/policies/tiles/. Overpass public endpoint: https://overpass-api.de/. Free pilot only; outside listings are independently contributed and are not verified or exhaustive. Do not bulk download or prefetch. flutter_map (BSD-3-Clause) and latlong2 (Apache-2.0) license texts are included in Flutter's bundled licenses.
+
+## Regional OSM place/street index
+Source extracts: https://download.geofabrik.de/asia/jordan.html and https://download.geofabrik.de/asia/gcc-states.html. The separate derived index is licensed ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/; attribution to OpenStreetMap contributors https://www.openstreetmap.org/copyright. Public machine-readable copy: https://al-mukhtar-api.onrender.com/v1/map/dataset . It contains only map features, never Mukhtar user data. The index is a dated snapshot, not a complete business register; exclusions and name requirements apply. See backend/tools/build_osm_index.py to reproduce or refresh it. Maps background tiles remain subject to OSM standard tile policy.
