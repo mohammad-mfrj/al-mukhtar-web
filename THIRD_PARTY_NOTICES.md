@@ -8,3 +8,6 @@ Bundled original IBM Plex Sans Arabic and Inter font files: SIL OFL 1.1. Full co
 - Removed two unused editorial images whose source rights were unverified.
 
 Country geometry: Natural Earth, 1:10m Admin 0 Countries, public domain. Subset of JO, QA, SA, AE, OM, BH and KW from https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_admin_0_countries.geojson. Approximate boundaries for discovery only.
+
+## Maps and public place data
+Map data: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright). Standard tiles: https://operations.osmfoundation.org/policies/tiles/. Overpass public endpoint: https://overpass-api.de/. Free pilot only; outside listings are independently contributed and are not verified or exhaustive. Do not bulk download or prefetch. flutter_map (BSD-3-Clause) and latlong2 (Apache-2.0) license texts are included in Flutter's bundled licenses.
