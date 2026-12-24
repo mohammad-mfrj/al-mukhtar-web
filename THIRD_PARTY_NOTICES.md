@@ -3,7 +3,7 @@ Bundled original IBM Plex Sans Arabic and Inter font files: SIL OFL 1.1. Full co
 
 ## Editorial images in iteration 3
 - dining.jpg: Lebanese style hummus, Beyrouthhh, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Lebanese_style_hummus.jpg ; displayed cropped; https://creativecommons.org/licenses/by/3.0/ . Attribution shown in the in-app About & licenses page.
-- hero_play.jpg: Scudamore Field at NKU Soccer Stadium 2024, Kithira, CC0 1.0; https://commons.wikimedia.org/wiki/File:Scudamore_Field_at_NKU_Soccer_Stadium_2024.jpg ; resized JPEG.
+- hero_play.jpg: Padel court Nsambya, Samson Ssemakadde, CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ ; source https://commons.wikimedia.org/wiki/File:Padel_court_Nsambya.jpg ; resized JPEG and display crop, illustrative only.
 - National flag images: Saudi Arabia, UAE, Kuwait and Bahrain via Wikimedia Commons national flag files (public-domain/simple national insignia); Oman CIA Factbook 2004 public-domain PNG. Qatar and Jordan rendered from national designs. Flags are country selectors only, not endorsements. National-symbol rules may apply separately from copyright.
 - Removed two unused editorial images whose source rights were unverified.
 
