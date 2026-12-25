@@ -115,3 +115,4 @@ Unmodified Wikimedia thumbnail files. The original licenses below apply to the i
 ## Dining photos (archival, unmodified licensed thumbnails)
 - d_turkey_central.jpg — Turkey Central Doha Qatar.jpg — Isabell Schulz | CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0 | https://commons.wikimedia.org/wiki/File:Turkey_Central_Doha_Qatar.jpg
 - d_ghantoot_royal.jpg — Ghantoot Royal Restaurant meal.jpg — Elgaard | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Ghantoot_Royal_Restaurant_meal.jpg
+- d_alaoberg_amman.jpg | Cafe Alaoberg Amman 1.jpg | Freedom's Falcon | CC BY-SA 3.0 | https://creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Cafe_Alaoberg_Amman_1.jpg
