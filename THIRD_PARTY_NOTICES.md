@@ -111,3 +111,7 @@ Unmodified Wikimedia thumbnail files. The original licenses below apply to the i
 - v151158210.jpg — Inside the Amman International Stadium.jpg — GhaziTwaissi | CC0 https://creativecommons.org/publicdomain/zero/1.0/deed.en | https://commons.wikimedia.org/wiki/File:Inside_the_Amman_International_Stadium.jpg
 
 - v101717092.jpg — Al-hassan stadium.jpg — Owis miq | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Al-hassan_stadium.jpg
+
+## Dining photos (archival, unmodified licensed thumbnails)
+- d_turkey_central.jpg — Turkey Central Doha Qatar.jpg — Isabell Schulz | CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0 | https://commons.wikimedia.org/wiki/File:Turkey_Central_Doha_Qatar.jpg
+- d_ghantoot_royal.jpg — Ghantoot Royal Restaurant meal.jpg — Elgaard | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Ghantoot_Royal_Restaurant_meal.jpg
