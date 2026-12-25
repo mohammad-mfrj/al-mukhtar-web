@@ -23,3 +23,91 @@ Source extracts: https://download.geofabrik.de/asia/jordan.html and https://down
 - hashem.jpg: Hashem Restaurant Amman 1, Freedom's Falcon, CC BY-SA 3.0, 2014. https://commons.wikimedia.org/wiki/File:Hashem_Restaurant_Amman_1.jpg ; resized derivative licensed CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
 - albidda.jpg: Al Bida Park, Westbay Doha, Qatar - panoramio, Jaseem Hamza, CC BY 3.0, 2013. https://commons.wikimedia.org/wiki/File:Al_Bida_Park,_Westbay_Doha,_Qatar_-_panoramio.jpg ; resized JPEG, https://creativecommons.org/licenses/by/3.0/
 CC0 legal text: https://creativecommons.org/publicdomain/zero/1.0/. Category artwork is illustrative, not photography of any specific indexed place; Hashem and Al Bidda photos are archival, not current conditions.
+
+- Al Hussein Public Parks — روخو · CC BY-SA 3.0 https://commons.wikimedia.org/wiki/File:Al_Hussein_Public_Parks_4.JPG
+
+- Al Waab and Aspire Zone — WBJ Adventures · CC BY 3.0 https://commons.wikimedia.org/wiki/File:Aerial_view_of_Al_Waab_and_Aspire_Zone.jpg
+
+## Sports venues — Wikimedia Commons
+
+Unmodified Wikimedia thumbnail files. The original licenses below apply to the individual photographs.
+
+- v154915951.jpg — Qatar open 2017 SF, Murray vs Berdych1181.jpg — Preacher lad | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Qatar_open_2017_SF,_Murray_vs_Berdych1181.jpg
+
+- v154923131.jpg — World Cup Qualifiers.jpg — Tsutomu Takasu | CC BY 2.0 https://creativecommons.org/licenses/by/2.0 | https://commons.wikimedia.org/wiki/File:World_Cup_Qualifiers.jpg
+
+- v155034381.jpg — Entrance to Thani bin Jassim Stadium.jpg — kaartcam @ Mapillary.com | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Entrance_to_Thani_bin_Jassim_Stadium.jpg
+
+- v155038002.jpg — Al-Khor SC Stadium2 Qatar.jpg — Spetsnaz1991 | CC BY 2.0 https://creativecommons.org/licenses/by/2.0 | https://commons.wikimedia.org/wiki/File:Al-Khor_SC_Stadium2_Qatar.jpg
+
+- v321130474.jpg — Qatar univ stadium Doha.jpg — Spetsnaz 1991 | CC BY 2.0 https://creativecommons.org/licenses/by/2.0 | https://commons.wikimedia.org/wiki/File:Qatar_univ_stadium_Doha.jpg
+
+- v322579187.jpg — Duhail Sports Arena (interior), Qatar.jpg — Zyzzzzzy | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Duhail_Sports_Arena_(interior),_Qatar.jpg
+
+- v684020896.jpg — Brésil vs Serbie.jpg — Adnen1985 | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Br%C3%A9sil_vs_Serbie.jpg
+
+- v684135642.jpg — 2022 FIFA World Cup Korea Uruguay 01.jpg — Korea.net / Korean Culture and Information Service (Photographer name) | CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0 | https://commons.wikimedia.org/wiki/File:2022_FIFA_World_Cup_Korea_Uruguay_01.jpg
+
+- v684148159.jpg — 28 10 2019 Visita ao estádio de futebol Al Janoub (48977932316).jpg — Palácio do Planalto from Brasilia, Brasil | CC BY 2.0 https://creativecommons.org/licenses/by/2.0 | https://commons.wikimedia.org/wiki/File:28_10_2019_Visita_ao_est%C3%A1dio_de_futebol_Al_Janoub_(48977932316).jpg
+
+- v715878985.jpg — Al Bayt Stadium.jpg — Kabhi2011 | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Al_Bayt_Stadium.jpg
+
+- v13417595.jpg — 2022 FIFA World Cup at Al Thumama Stadium.jpg — Adnen1985 | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:2022_FIFA_World_Cup_at_Al_Thumama_Stadium.jpg
+
+- v1033837734.jpg — Lusail sports Arena, interior1.jpg — Zyzzzzzy | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Lusail_sports_Arena,_interior1.jpg
+
+- v1436743141.jpg — Interior view of Suheim Bin Hamad Stadium in 2020.jpg — km2bp @ Mapillary.com | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Interior_view_of_Suheim_Bin_Hamad_Stadium_in_2020.jpg
+
+- v98868798.jpg — تطوير الملعب2.JPG — Fuad1987 | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:%D8%AA%D8%B7%D9%88%D9%8A%D8%B1_%D8%A7%D9%84%D9%85%D9%84%D8%B9%D8%A82.JPG
+
+- v28655847.jpg — Bahrain National Stadium.jpg — No machine-readable author provided. Chanad assumed (based on copyright claims). | CC BY-SA 2.5 https://creativecommons.org/licenses/by-sa/2.5 | https://commons.wikimedia.org/wiki/File:Bahrain_National_Stadium.jpg
+
+- v47393892.jpg — ArabiStagium.jpg — Ahmadalshami at en.wikipedia | CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:ArabiStagium.jpg
+
+- v62273686.jpg — Abu Dhabi Zayed Sports City Stadium 1.jpg — Валерий Дед | CC BY 3.0 https://creativecommons.org/licenses/by/3.0 | https://commons.wikimedia.org/wiki/File:Abu_Dhabi_Zayed_Sports_City_Stadium_1.jpg
+
+- v119616744.jpg — King Fahd International Stadium 2020s.jpg — Meshari Alawfi | CC BY 4.0 https://creativecommons.org/licenses/by/4.0 | https://commons.wikimedia.org/wiki/File:King_Fahd_International_Stadium_2020s.jpg
+
+- v201292184.jpg — Dubai Maktoum Bin Rashid Al Maktoum Stadium 2.jpg — Валерий Дед | CC BY 3.0 https://creativecommons.org/licenses/by/3.0 | https://commons.wikimedia.org/wiki/File:Dubai_Maktoum_Bin_Rashid_Al_Maktoum_Stadium_2.jpg
+
+- v221094330.jpg — Seeb stadium.jpg — Fifimazlan | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Seeb_stadium.jpg
+
+- v224914363.jpg — Shamal sports club-Qatar.JPG — Irshadpp | CC BY 3.0 https://creativecommons.org/licenses/by/3.0 | https://commons.wikimedia.org/wiki/File:Shamal_sports_club-Qatar.JPG
+
+- v291221534.jpg — Al-Hazm Club Stadium.JPG — Abodi009 | CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Al-Hazm_Club_Stadium.JPG
+
+- v365031939.jpg — Finish line Dubai Autodrome.jpg — Curtis Palmer from Vestavia Hills (Birmingham), Alabama, USA | CC BY 2.0 https://creativecommons.org/licenses/by/2.0 | https://commons.wikimedia.org/wiki/File:Finish_line_Dubai_Autodrome.jpg
+
+- v6941673.jpg — YasMarina1.jpeg — Pi3.124 | CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:YasMarina1.jpeg
+
+- v504162355.jpg — Jawhara Stadium.jpg — saudipics | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Jawhara_Stadium.jpg
+
+- v573711911.jpg — 1 King Khalid stadium.jpg — Slayym | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:1_King_Khalid_stadium.jpg
+
+- v612395873.jpg — Coca-Cola Arena - 15 Nov 2019 .jpg — Ninoksha Maria | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Coca-Cola_Arena_-_15_Nov_2019_.jpg
+
+- v616859990.jpg — Kazmastadium.jpg — Ahmadalshami at en.wikipedia | CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Kazmastadium.jpg
+
+- v623544763.jpg — Entire King Saud University Stadium.jpg — Alina.chiorean | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Entire_King_Saud_University_Stadium.jpg
+
+- v9125734.jpg — Rashid Stadium3.jpg — Øyvind Kvamme-Vik | CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Rashid_Stadium3.jpg
+
+- v771618480.jpg — Al-Bukiryah Club Stadium.jpg — Abodi009 | CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Al-Bukiryah_Club_Stadium.jpg
+
+- v846715089.jpg — Prince Abdullah bin Jalawi Stadium 15 April 2011.JPG — Abodi009 | CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Prince_Abdullah_bin_Jalawi_Stadium_15_April_2011.JPG
+
+- v945488272.jpg — Mohammed Bin Fahd Stadium, Dammam, Saudi Arabia.jpg — على المزارقه | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Mohammed_Bin_Fahd_Stadium,_Dammam,_Saudi_Arabia.jpg
+
+- v1128428138.jpg — Prince Abdul Aziz bin Musa'ed Stadium 13 October 2010.jpg — Suliman Al-Kurishan from Unaizah , Saudi Arabia | CC BY 2.0 https://creativecommons.org/licenses/by/2.0 | https://commons.wikimedia.org/wiki/File:Prince_Abdul_Aziz_bin_Musa%27ed_Stadium_13_October_2010.jpg
+
+- v1244629972.jpg — King Abdullah Sport City Stadium A.jpg — Suliman Al-Kurishan from Unaizah , Saudi Arabia | CC BY 2.0 https://creativecommons.org/licenses/by/2.0 | https://commons.wikimedia.org/wiki/File:King_Abdullah_Sport_City_Stadium_A.jpg
+
+- v1267996404.jpg — Al-Qaisumah Club - 4.jpg — Slayym | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Al-Qaisumah_Club_-_4.jpg
+
+- v1364817854.jpg — Prince Salman Bin Abdulaziz Sport City Stadium 2010.jpg — Suliman Al-Kurishan from Unaizah , Saudi Arabia | CC BY 2.0 https://creativecommons.org/licenses/by/2.0 | https://commons.wikimedia.org/wiki/File:Prince_Salman_Bin_Abdulaziz_Sport_City_Stadium_2010.jpg
+
+- v1559873396.jpg — Prince Abdullah Al-Faisal Sports City.jpg — FIFA | CC BY-SA 2.5 https://creativecommons.org/licenses/by-sa/2.5 | https://commons.wikimedia.org/wiki/File:Prince_Abdullah_Al-Faisal_Sports_City.jpg
+
+- v151158210.jpg — Inside the Amman International Stadium.jpg — GhaziTwaissi | CC0 https://creativecommons.org/publicdomain/zero/1.0/deed.en | https://commons.wikimedia.org/wiki/File:Inside_the_Amman_International_Stadium.jpg
+
+- v101717092.jpg — Al-hassan stadium.jpg — Owis miq | CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Al-hassan_stadium.jpg
